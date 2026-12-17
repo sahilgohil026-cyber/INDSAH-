@@ -1,0 +1,11 @@
+
+{
+  "name": "INDSAH",
+  "short_name": "INDSAH",
+  "description": "India's Social Media Platform",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111111",
+  "orientation": "portrait"
+}
